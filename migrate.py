@@ -3,6 +3,11 @@ import sqlite3
 from peewee import SqliteDatabase
 from models import User, TopUp, Withdrawal, DepositTransfer, UserTransfer
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 _DB_NAME = 'ascension.db'
 
 print('Delete current database? (Y/n)')

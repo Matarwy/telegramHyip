@@ -8,6 +8,11 @@ from telegram.ext import Dispatcher
 import lang
 import tariffs
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 db = SqliteDatabase('ascension.db')
 
 

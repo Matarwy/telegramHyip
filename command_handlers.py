@@ -6,6 +6,11 @@ import lang
 from decorators import user_auth
 from models import User
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 @run_async
 def _start_command(bot, update, args):

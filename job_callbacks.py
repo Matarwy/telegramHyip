@@ -3,6 +3,11 @@ import config
 import tariffs
 from models import User
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 def reward_users(bot):
     levels_percentage = tariffs.get_referral_levels_percentage()

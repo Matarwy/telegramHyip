@@ -2,6 +2,11 @@ import xlsxwriter
 from telegram.ext import run_async
 import tariffs
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 _EXCEL_DOCS_FOLDER = 'docs'
 
 

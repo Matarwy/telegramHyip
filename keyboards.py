@@ -1,5 +1,10 @@
 from telegram import ReplyKeyboardMarkup
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 MAIN_BUTTONS = {
     'bank': '💰 My score',
     'top_up': '💼 Invest',

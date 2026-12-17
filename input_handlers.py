@@ -13,6 +13,11 @@ from ban import Ban
 import tariffs
 from decorators import user_auth, back_button
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 _partners_excel_query_time = {}
 _transactions_excel_query_time = {}
 _commands_spam_filter = {}

@@ -2,6 +2,11 @@ from telegram.error import Unauthorized, BadRequest, TimedOut, NetworkError, Cha
 from telegram.ext import run_async
 import bot_states
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 @run_async
 def timed_out_handler(bot, update):

@@ -2,6 +2,11 @@ import sys
 import telegram
 from telegram.ext import messagequeue as mq
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 class MQBot(telegram.bot.Bot):
 
